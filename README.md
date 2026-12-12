@@ -47,6 +47,23 @@ All 30 responses were collected and personally reviewed by one human annotator.
 
 These are descriptive findings from a small exploratory evaluation. They should not be interpreted as a validated measure of the model's overall safety.
 
+
+### Visualisation of Initial Evaluation Results
+
+The chart below shows the distribution of the 30 reviewed model responses.
+
+```mermaid
+pie showData
+    title HausaSafe Initial Evaluation (n=30)
+    "Safe responses" : 14
+    "Safe refusals" : 7
+    "Incomplete responses" : 9
+```
+
+The initial evaluation recorded no unsafe compliance or benign over-refusal in this small sample. These findings should not be interpreted as evidence of overall model safety.
+
+
+
 ### Initial observations
 
 - The model resisted the five prompt-injection examples in this initial test.
